@@ -40,10 +40,17 @@ h1{font-size:clamp(40px,8vw,75px);font-weight:900}
 .avatar{width:105px;height:105px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;background:linear-gradient(135deg,#7622d9,#d18bff);font-size:40px;font-weight:900;box-shadow:0 0 35px #922cff66}
 .note{margin-top:22px;color:#d8c9e7;background:#1b1128;border-right:3px solid var(--purple);padding:13px 16px;border-radius:8px;line-height:1.9}
 footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--muted);font-size:13px}
-@media(max-width:650px){header{padding:12px 5%;align-items:flex-start;flex-direction:column}nav{gap:5px}nav button{font-size:12px;padding:6px 8px}section{padding:50px 6%}.title{font-size:28px}}
+@media(max-width:650px){
+header{padding:12px 5%;align-items:flex-start;flex-direction:column}
+nav{gap:5px}
+nav button{font-size:12px;padding:6px 8px}
+section{padding:50px 6%}
+.title{font-size:28px}
+}
 </style>
 </head>
 <body>
+
 <header>
  <div class="logo">ZORIX BOT</div>
  <nav>
@@ -67,8 +74,11 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
 <section id="commands">
  <h2 class="title">BOT <span class="gradient">COMMANDS</span></h2>
  <p class="desc">كل أوامر ZORIX BOT مقسمة حسب الوظيفة، مع شرح مختصر لكل أمر.</p>
+
  <div class="grid">
-  <article class="card"><h3>⚙️ الإعدادات واللوحات</h3>
+
+  <article class="card">
+   <h3>⚙️ الإعدادات واللوحات</h3>
    <div class="command">/تقديم</div><p>إعدادات التقديمات بالأزرار وإرسال اللوحة.</p>
    <div class="command">/تكت</div><p>إعدادات التكت وإرسال اللوحة.</p>
    <div class="command">/panel_edit</div><p>تعديل لوحة اتبعتت.</p>
@@ -78,7 +88,9 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
    <div class="command">/welcome_off</div><p>إيقاف الترحيب.</p>
    <div class="command">/settings</div><p>إعداد رتبة الإدارة والرتبة التلقائية ورومات اللوج والتقييم والاقتراحات.</p>
   </article>
-  <article class="card"><h3>📖 القرآن والأغاني</h3>
+
+  <article class="card">
+   <h3>📖 القرآن والأغاني</h3>
    <div class="command">/quran</div><p>تشغيل القرآن في روم تحدده.</p>
    <div class="command">/quran_stop</div><p>إيقاف القرآن.</p>
    <div class="command">/اغنية تشغيل</div><p>تشغيل أغنية بالاسم المحفوظ أو ملف أو رابط مباشر.</p>
@@ -90,11 +102,14 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
    <div class="command">/مكتبة مسح</div><p>مسح أغنية محفوظة.</p>
    <div class="command">/مكتبة القائمة</div><p>عرض الأغاني المحفوظة.</p>
   </article>
-  <article class="card"><h3>🛡️ الإدارة والحماية</h3>
+
+  <article class="card">
+   <h3>🛡️ الإدارة والحماية</h3>
    <div class="command">/clear</div><p>مسح من 1 إلى 100 رسالة.</p>
    <div class="command">/kick</div><p>طرد عضو.</p>
    <div class="command">/ban</div><p>حظر عضو.</p>
    <div class="command">/timeout</div><p>ميوت مؤقت بالدقايق.</p>
+   <div class="command">/سيرفر</div><p>تجهيز السيرفر برتب ورومات حسب نوعه مع باقي الأوامر.</p>
    <div class="command">/حماية الروابط</div><p>تشغيل منع الروابط وتحديد مدة التايم أوت.</p>
    <div class="command">/حماية منع_كلمة</div><p>إضافة كلمة ممنوعة.</p>
    <div class="command">/حماية شيل_كلمة</div><p>إلغاء منع كلمة.</p>
@@ -103,13 +118,17 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
    <div class="command">/رتبة انشاء ومسح</div><p>إنشاء رتبة أو مسحها.</p>
    <div class="command">/رتبة لون</div><p>تغيير لون رتبة.</p>
   </article>
-  <article class="card"><h3>💬 الردود والاختصارات</h3>
+
+  <article class="card">
+   <h3>💬 الردود والاختصارات</h3>
    <div class="command">/رد اضافة ومسح والقائمة</div><p>إدارة الرد التلقائي: إضافة أو مسح أو عرض القائمة.</p>
    <div class="command">/اختصار اضافة ومسح والقائمة</div><p>إدارة اختصارات بتتكتب في الشات.</p>
    <div class="command">/قول</div><p>إرسال رسالة باسم البوت.</p>
    <div class="command">/الوان</div><p>تحديد لون اللوجات أو الاقتراحات.</p>
   </article>
-  <article class="card"><h3>🏆 اللفلات</h3>
+
+  <article class="card">
+   <h3>🏆 اللفلات</h3>
    <div class="command">/rank</div><p>عرض لفلك أو لفل عضو.</p>
    <div class="command">/leaderboard</div><p>عرض أعلى 10 أعضاء.</p>
    <div class="command">/levelrole</div><p>تحديد رتبة عند لفل معين.</p>
@@ -117,23 +136,27 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
    <div class="command">/لفل تشغيل</div><p>تشغيل أو إيقاف اللفلات.</p>
    <div class="command">/لفل روم</div><p>تحديد روم رسائل اللفل.</p>
   </article>
-  <article class="card"><h3>⭐ متنوع</h3>
+
+  <article class="card">
+   <h3>⭐ متنوع</h3>
    <div class="command">/rating_panel</div><p>إرسال لوحة تقييم.</p>
    <div class="command">/rate</div><p>تقييم السيرفر.</p>
    <div class="command">/suggest</div><p>إرسال اقتراح.</p>
    <div class="command">/ping</div><p>معرفة سرعة استجابة البوت.</p>
   </article>
+
  </div>
 </section>
 
 <section id="systems">
  <h2 class="title">ZORIX <span class="gradient">SYSTEMS</span></h2>
- <p class="desc">نظرة عامة على مجموعات وظائف البوت حسب الأوامر التي زودنا بها.</p>
+ <p class="desc">نظرة عامة على مجموعات وظائف البوت حسب الأوامر.</p>
  <div class="grid">
   <article class="card"><h3>📝 التقديمات والتكت</h3><p>إعداد لوحات التقديمات والتذاكر وإرسالها وتعديل اللوحات أو حذفها.</p></article>
   <article class="card"><h3>👋 الترحيب</h3><p>إعداد الترحيب وتجربته وإيقافه.</p></article>
   <article class="card"><h3>📖 القرآن والموسيقى</h3><p>تشغيل القرآن وإيقافه، وتشغيل الأغاني وإدارة القائمة والمكتبة المحفوظة.</p></article>
   <article class="card"><h3>🛡️ الإدارة والحماية</h3><p>إدارة الأعضاء والرسائل والرتب، ومنع الروابط والكلمات.</p></article>
+  <article class="card"><h3>🖥️ تجهيز السيرفر</h3><p>تجهيز السيرفر برتب ورومات حسب نوع السيرفر باستخدام أمر /سيرفر.</p></article>
   <article class="card"><h3>💬 الردود والاختصارات</h3><p>إعداد ردود تلقائية واختصارات للشات وإرسال رسائل باسم البوت.</p></article>
   <article class="card"><h3>🏆 نظام اللفلات</h3><p>متابعة الرتب والمستويات ولوحة أفضل عشرة أعضاء والتحكم في إعدادات اللفلات.</p></article>
   <article class="card"><h3>⭐ التقييم والاقتراحات</h3><p>لوحات تقييم السيرفر واستقبال التقييمات والاقتراحات.</p></article>
@@ -154,15 +177,29 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
   <div style="margin-top:25px;color:#aaa">PHONE: 01288065849</div>
  </div>
 </section>
-<footer>© 2026 ZORIX BOT — ALL RIGHTS RESERVED<br>DEVELOPED BY STEVEN 💜</footer>
+
+<footer>
+© 2026 ZORIX BOT — ALL RIGHTS RESERVED<br>
+DEVELOPED BY STEVEN 💜
+</footer>
+
 <script>
 const navButtons=document.querySelectorAll('nav button');
+
 function showPage(page){
- document.querySelectorAll('section').forEach(section=>section.classList.toggle('active',section.id===page));
- navButtons.forEach(button=>button.classList.toggle('active',button.dataset.page===page));
+ document.querySelectorAll('section').forEach(section=>{
+  section.classList.toggle('active',section.id===page);
+ });
+ navButtons.forEach(button=>{
+  button.classList.toggle('active',button.dataset.page===page);
+ });
  window.scrollTo({top:0,behavior:'smooth'});
 }
-navButtons.forEach(button=>button.addEventListener('click',()=>showPage(button.dataset.page)));
+
+navButtons.forEach(button=>{
+ button.addEventListener('click',()=>showPage(button.dataset.page));
+});
 </script>
+
 </body>
 </html>
