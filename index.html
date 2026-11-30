@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0614">
+<title>ZORIX BOT | Official Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0614;--panel:#160d24;--purple:#922cff;--light:#c99aff;--muted:#b8acc7;--line:#39234f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:#fff;min-height:100vh}
+header{position:sticky;top:0;z-index:10;background:#10091ddd;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:14px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:25px;font-weight:900;color:var(--light);letter-spacing:1px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav button{font:inherit;color:#e9ddf5;background:transparent;border:0;padding:8px 12px;border-radius:9px;cursor:pointer}
+nav button:hover,nav button.active{background:#542080;color:white}
+section{display:none;min-height:78vh;padding:70px 8%}
+section.active{display:block}
+.hero{min-height:83vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 45%,#61229b55,transparent 65%)}
+.tag{color:var(--light);border:1px solid #8544b9;padding:6px 18px;border-radius:30px;margin-bottom:22px;font-size:13px}
+h1{font-size:clamp(38px,8vw,76px);line-height:1.25;font-weight:900}
+.gradient{background:linear-gradient(90deg,#9b36ff,#e5c9ff,#8c2cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{color:var(--muted);margin:18px auto 30px;max-width:650px;line-height:2}
+.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;padding:12px 24px;border-radius:10px;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}
+.primary{background:linear-gradient(100deg,#7020c5,#a23cff);color:white}
+.secondary{border:1px solid #9453c6;color:#e4caff}
+.title{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+.desc{color:var(--muted);line-height:2;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:28px}
+.card{background:linear-gradient(145deg,#211331,#120b1d);border:1px solid var(--line);border-radius:16px;padding:23px;transition:.2s}
+.card:hover{border-color:var(--purple);transform:translateY(-4px)}
+.card h3{color:var(--light);margin-bottom:12px}
+.card p{color:var(--muted);line-height:1.9;font-size:14px}
+.command{direction:ltr;text-align:left;color:#d7b4ff;background:#090510;padding:9px 12px;border-radius:8px;margin:13px 0 7px;font-weight:700}
+.note{margin-top:24px;color:#d4c5e3;background:#1a1026;border-right:3px solid var(--purple);padding:13px 16px;border-radius:8px;line-height:1.9}
+.profile{max-width:650px;margin:25px auto;text-align:center;padding:35px}
+.avatar{width:100px;height:100px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:linear-gradient(135deg,#7622d9,#d18bff);font-size:42px;font-weight:900;box-shadow:0 0 35px #922cff66}
+footer{text-align:center;padding:25px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media(max-width:650px){header{align-items:flex-start;flex-direction:column;padding:12px 5%}nav{width:100%;justify-content:space-between}nav button{font-size:12px;padding:7px}section{padding:50px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">ZORIX BOT</div>
+  <nav aria-label="القائمة الرئيسية">
+    <button class="active" data-page="home">الرئيسية</button>
+    <button data-page="commands">الأوامر</button>
+    <button data-page="systems">الأنظمة</button>
+    <button data-page="developer">المطور</button>
+  </nav>
+</header>
+
+<section id="home" class="active hero">
+  <div class="tag">OFFICIAL ZORIX WEBSITE</div>
+  <h1>WELCOME TO<br><span class="gradient">ZORIX BOT</span></h1>
+  <p class="subtitle">أهلاً بيك في الموقع الرسمي لبوت ZORIX 💜<br>اكتشف معلومات البوت وروابطه وتعرّف على المطور.</p>
+  <div class="buttons">
+    <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1576563426434744533" target="_blank" rel="noopener">ADD BOT TO SERVER</a>
+    <a class="btn secondary" href="https://discord.gg/WNXzHu74" target="_blank" rel="noopener">BOT SUPPORT SERVER</a>
+  </div>
+</section>
+
+<section id="commands">
+  <h2 class="title">BOT <span class="gradient">COMMANDS</span></h2>
+  <p class="desc">أمثلة توضيحية لأوامر شائعة. استبدلها بالأوامر الموجودة فعلياً في ZORIX قبل نشر الموقع.</p>
+  <div class="grid">
+    <article class="card"><h3>General Commands</h3>
+      <div class="command">/help</div><p>عرض قائمة المساعدة والأوامر المتاحة.</p>
+      <div class="command">/ping</div><p>معرفة سرعة استجابة البوت.</p>
+      <div class="command">/botinfo</div><p>عرض معلومات البوت.</p>
+    </article>
+    <article class="card"><h3>Moderation Commands</h3>
+      <div class="command">/ban</div><p>حظر عضو من السيرفر إذا كانت الميزة مدعومة.</p>
+      <div class="command">/kick</div><p>طرد عضو من السيرفر إذا كانت الميزة مدعومة.</p>
+      <div class="command">/timeout</div><p>إعطاء عضو مهلة زمنية إذا كانت الميزة مدعومة.</p>
+    </article>
+    <article class="card"><h3>Server Commands</h3>
+      <div class="command">/serverinfo</div><p>عرض معلومات السيرفر.</p>
+      <div class="command">/userinfo</div><p>عرض معلومات عضو.</p>
+      <div class="command">/avatar</div><p>عرض صورة حساب العضو.</p>
+    </article>
+  </div>
+  <div class="note">تنبيه: هذه أسماء أمثلة وليست قائمة مؤكدة بأوامر البوت الفعلية.</div>
+</section>
+
+<section id="systems">
+  <h2 class="title">ZORIX <span class="gradient">SYSTEMS</span></h2>
+  <p class="desc">تعريف مبدئي بأنظمة يمكن توضيحها في الموقع. احتفظ فقط بالأنظمة الموجودة فعلاً في البوت.</p>
+  <div class="grid">
+    <article class="card"><h3>🛡️ Moderation</h3><p>أدوات إدارة الإشراف وتنظيم الأعضاء.</p></article>
+    <article class="card"><h3>🎫 Ticket System</h3><p>نظام تذاكر للتواصل مع فريق الإدارة.</p></article>
+    <article class="card"><h3>👋 Welcome System</h3><p>رسائل ترحيب للأعضاء الجدد.</p></article>
+    <article class="card"><h3>📋 Logs System</h3><p>تسجيل الأحداث والتغييرات داخل السيرفر.</p></article>
+    <article class="card"><h3>⚙️ Auto Role</h3><p>إسناد رتب تلقائياً وفق إعدادات السيرفر.</p></article>
+    <article class="card"><h3>🎮 Fun System</h3><p>أوامر ترفيهية وتفاعلية للأعضاء.</p></article>
+  </div>
+  <div class="note">عدّل وصف الأنظمة ليتوافق مع خصائص ZORIX الحقيقية.</div>
+</section>
+
+<section id="developer">
+  <h2 class="title" style="text-align:center">ABOUT <span class="gradient">DEVELOPER</span></h2>
+  <div class="card profile">
+    <div class="avatar">S</div>
+    <h2>STEVEN</h2>
+    <p style="color:#c99aff;margin:8px 0 16px">BOT DEVELOPER & PROGRAMMER</p>
+    <p class="desc">أهلاً بيكم، أنا Steven مطور ومبرمج بوتات ديسكورد. متاح لتطوير وبرمجة بوتات حسب الطلب وتصميم أنظمة مخصصة.</p>
+    <div class="buttons">
+      <a class="btn primary" href="https://discord.gg/5ArBr2ns" target="_blank" rel="noopener">MY DISCORD</a>
+      <a class="btn secondary" href="https://wa.me/201288065849" target="_blank" rel="noopener">WHATSAPP</a>
+    </div>
+    <p style="margin-top:20px;color:#b8acc7">PHONE: 01288065849</p>
+  </div>
+</section>
+
+<footer>© 2026 ZORIX BOT — ALL RIGHTS RESERVED<br>DEVELOPED BY STEVEN 💜</footer>
+<script>
+const buttons = document.querySelectorAll('nav button');
+function showPage(page){
+  document.querySelectorAll('section').forEach(s=>s.classList.toggle('active',s.id===page));
+  buttons.forEach(b=>b.classList.toggle('active',b.dataset.page===page));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+buttons.forEach(button=>button.addEventListener('click',()=>showPage(button.dataset.page)));
+</script>
+</body>
+</html>
