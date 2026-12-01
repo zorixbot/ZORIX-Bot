@@ -1,4 +1,5 @@
-html = r'''<!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
@@ -7,67 +8,241 @@ html = r'''<!DOCTYPE html>
 <meta name="description" content="الموقع الرسمي لبوت ZORIX BOT لديسكورد. اكتشف الأوامر والأنظمة وأضف البوت إلى سيرفرك.">
 <title>ZORIX BOT | Official Website</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
 :root{
- --bg:#050505;--panel:#100d12;--panel2:#171017;
- --purple:#8b2cff;--purple-light:#c18aff;
- --red:#e32636;--gold:#e6b84a;--white:#fff;--muted:#b8adb9;
+ --bg:#050505;
+ --panel:#100d12;
+ --panel2:#171017;
+ --purple:#8b2cff;
+ --purple-light:#c18aff;
+ --red:#e32636;
+ --gold:#e6b84a;
+ --white:#fff;
+ --muted:#b8adb9;
  --line:#38213f;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
- font-family:'Cairo',sans-serif;color:var(--white);background:
+ font-family:'Cairo',sans-serif;
+ color:var(--white);
+ background:
  radial-gradient(ellipse at 15% 15%,#54118b22,transparent 35%),
- radial-gradient(ellipse at 85% 30%,#b5122520,transparent 32%),var(--bg);
+ radial-gradient(ellipse at 85% 30%,#b5122520,transparent 32%),
+ var(--bg);
 }
 header{
- position:sticky;top:0;z-index:10;background:#080608ed;
- backdrop-filter:blur(15px);border-bottom:1px solid #6d3280;
- box-shadow:0 5px 25px #0009;padding:15px 7%;
- display:flex;align-items:center;justify-content:space-between;gap:15px
+ position:sticky;
+ top:0;
+ z-index:10;
+ background:#080608ed;
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid #6d3280;
+ box-shadow:0 5px 25px #0009;
+ padding:15px 7%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:15px;
 }
-.logo{font-size:27px;font-weight:900;background:linear-gradient(90deg,var(--gold),var(--purple-light),var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{
+ font-size:27px;
+ font-weight:900;
+ background:linear-gradient(90deg,var(--gold),var(--purple-light),var(--red));
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+}
 nav{display:flex;gap:12px;flex-wrap:wrap}
-nav button{font:inherit;color:#ddd;background:transparent;border:0;font-size:14px;cursor:pointer;padding:7px 10px;border-radius:8px;transition:.25s}
-nav button:hover,nav button.active{background:linear-gradient(110deg,#6d20b5,#a71935);color:white;box-shadow:0 0 18px #852cff55}
-section{display:none;min-height:85vh;padding:65px 8%}
+nav button{
+ font:inherit;
+ color:#ddd;
+ background:transparent;
+ border:0;
+ font-size:14px;
+ cursor:pointer;
+ padding:7px 10px;
+ border-radius:8px;
+ transition:.25s;
+}
+nav button:hover,nav button.active{
+ background:linear-gradient(110deg,#6d20b5,#a71935);
+ color:white;
+ box-shadow:0 0 18px #852cff55;
+}
+section{
+ display:none;
+ min-height:85vh;
+ padding:65px 8%;
+}
 section.active{display:block}
-.hero{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:85vh;background:radial-gradient(ellipse at center,#6b1b9b30,transparent 55%),radial-gradient(ellipse at 75% 65%,#b20d2520,transparent 45%)}
-.tag{color:var(--gold);border:1px solid #a66bcb;padding:7px 20px;border-radius:30px;margin-bottom:20px;font-size:13px;box-shadow:0 0 18px #8b2cff22}
+.hero{
+ text-align:center;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ min-height:85vh;
+ background:
+ radial-gradient(ellipse at center,#6b1b9b30,transparent 55%),
+ radial-gradient(ellipse at 75% 65%,#b20d2520,transparent 45%);
+}
+.tag{
+ color:var(--gold);
+ border:1px solid #a66bcb;
+ padding:7px 20px;
+ border-radius:30px;
+ margin-bottom:20px;
+ font-size:13px;
+ box-shadow:0 0 18px #8b2cff22;
+}
 h1{font-size:clamp(40px,8vw,75px);font-weight:900}
-.gradient{background:linear-gradient(90deg,var(--purple),#e6c0ff,var(--gold),var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
-.subtitle{color:var(--muted);margin:15px 0 30px;max-width:600px;line-height:2}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.btn{padding:13px 25px;border-radius:10px;text-decoration:none;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:.3s;cursor:pointer;border:1px solid transparent}
+.gradient{
+ background:linear-gradient(90deg,var(--purple),#e6c0ff,var(--gold),var(--red));
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+}
+.subtitle{
+ color:var(--muted);
+ margin:15px 0 30px;
+ max-width:600px;
+ line-height:2;
+}
+.buttons{
+ display:flex;
+ gap:12px;
+ flex-wrap:wrap;
+ justify-content:center;
+}
+.btn{
+ padding:13px 25px;
+ border-radius:10px;
+ text-decoration:none;
+ font-weight:800;
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:10px;
+ transition:.3s;
+ cursor:pointer;
+ border:1px solid transparent;
+}
 .btn:hover{transform:translateY(-4px);filter:brightness(1.2)}
-.primary{background:linear-gradient(100deg,#7020d4,#a52cff,#c51d3b);color:white;box-shadow:0 0 22px #8b2cff40}
-.secondary{border-color:var(--gold);color:#f1d38a;background:#100b10}
+.primary{
+ background:linear-gradient(100deg,#7020d4,#a52cff,#c51d3b);
+ color:white;
+ box-shadow:0 0 22px #8b2cff40;
+}
+.secondary{
+ border-color:var(--gold);
+ color:#f1d38a;
+ background:#100b10;
+}
 .social-btn svg{width:23px;height:23px;flex:0 0 23px}
-.whatsapp-btn{border-color:#25D366;color:#b9ffd0;background:#07170e}
+.whatsapp-btn{
+ border-color:#25D366;
+ color:#b9ffd0;
+ background:#07170e;
+}
 .whatsapp-btn svg{fill:#25D366}
-.discord-btn{border-color:#5865F2;color:#d9dcff;background:#101225}
+.discord-btn{
+ border-color:#5865F2;
+ color:#d9dcff;
+ background:#101225;
+}
 .discord-btn svg{fill:#7289DA}
 .title{font-size:35px;margin-bottom:10px}
-.desc{color:var(--muted);margin-bottom:25px;line-height:1.9}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:25px}
-.card{background:linear-gradient(145deg,#1a111d,#0b090c);border:1px solid #4b2857;border-radius:15px;padding:22px;transition:.3s;box-shadow:0 8px 25px #0005}
-.card:hover{border-color:var(--purple-light);transform:translateY(-4px);box-shadow:0 0 22px #8b2cff25}
+.desc{
+ color:var(--muted);
+ margin-bottom:25px;
+ line-height:1.9;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:18px;
+ margin-top:25px;
+}
+.card{
+ background:linear-gradient(145deg,#1a111d,#0b090c);
+ border:1px solid #4b2857;
+ border-radius:15px;
+ padding:22px;
+ transition:.3s;
+ box-shadow:0 8px 25px #0005;
+}
+.card:hover{
+ border-color:var(--purple-light);
+ transform:translateY(-4px);
+ box-shadow:0 0 22px #8b2cff25;
+}
 .card h3{color:var(--gold);margin-bottom:12px}
-.card p{color:var(--muted);line-height:1.9;font-size:14px}
-.command{direction:ltr;text-align:left;color:#d9b8ff;background:#050505;border-right:3px solid var(--red);padding:9px 12px;border-radius:8px;margin:12px 0 6px;font-weight:bold;overflow-wrap:anywhere}
-.profile{max-width:600px;margin:30px auto;text-align:center;padding:35px}
-.avatar{width:105px;height:105px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;background:linear-gradient(135deg,#7622d9,#bd203c,#d6a83e);font-size:40px;font-weight:900;box-shadow:0 0 35px #922cff66}
-.crown{color:var(--gold);font-size:12px;margin-right:5px}
-footer{text-align:center;padding:25px;border-top:1px solid #573065;color:var(--muted);font-size:13px;background:#070607}
+.card p{
+ color:var(--muted);
+ line-height:1.9;
+ font-size:14px;
+}
+.command{
+ direction:ltr;
+ text-align:left;
+ color:#d9b8ff;
+ background:#050505;
+ border-right:3px solid var(--red);
+ padding:9px 12px;
+ border-radius:8px;
+ margin:12px 0 6px;
+ font-weight:bold;
+ overflow-wrap:anywhere;
+}
+.profile{
+ max-width:600px;
+ margin:30px auto;
+ text-align:center;
+ padding:35px;
+}
+.avatar{
+ width:105px;
+ height:105px;
+ border-radius:50%;
+ margin:0 auto 15px;
+ display:grid;
+ place-items:center;
+ background:linear-gradient(135deg,#7622d9,#bd203c,#d6a83e);
+ font-size:40px;
+ font-weight:900;
+ box-shadow:0 0 35px #922cff66;
+}
+.crown{
+ color:var(--gold);
+ font-size:12px;
+ margin-right:5px;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ border-top:1px solid #573065;
+ color:var(--muted);
+ font-size:13px;
+ background:#070607;
+}
 @media(max-width:650px){
- header{padding:12px 5%;align-items:flex-start;flex-direction:column}
- nav{gap:5px}nav button{font-size:12px;padding:6px 8px}
- section{padding:50px 6%}.title{font-size:28px}
+ header{
+  padding:12px 5%;
+  align-items:flex-start;
+  flex-direction:column;
+ }
+ nav{gap:5px}
+ nav button{font-size:12px;padding:6px 8px}
+ section{padding:50px 6%}
+ .title{font-size:28px}
 }
 </style>
 </head>
+
 <body>
+
 <header>
  <div class="logo">ZORIX BOT</div>
  <nav>
@@ -78,93 +253,363 @@ footer{text-align:center;padding:25px;border-top:1px solid #573065;color:var(--m
  </nav>
 </header>
 
+<!-- HOME -->
 <section id="home" class="active hero">
  <div class="tag">OFFICIAL ZORIX WEBSITE</div>
+
  <h1>WELCOME TO <span class="gradient">ZORIX BOT</span></h1>
- <p class="subtitle">أهلاً بيك في الموقع الرسمي لبوت ZORIX 💜<br>اكتشف أوامر البوت وأنظمته وخلي إدارة سيرفرك أسهل.</p>
+
+ <p class="subtitle">
+  أهلاً بيك في الموقع الرسمي لبوت ZORIX 💜<br>
+  اكتشف أوامر البوت وأنظمته وخلي إدارة سيرفرك أسهل.
+ </p>
+
  <div class="buttons">
-  <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1576563426434744533" target="_blank" rel="noopener">ADD BOT TO SERVER +</a>
-  <a class="btn secondary" href="https://discord.gg/WNXzHu74" target="_blank" rel="noopener">BOT SUPPORT</a>
+  <a class="btn primary"
+  href="https://discord.com/oauth2/authorize?client_id=1576563426434744533"
+  target="_blank" rel="noopener">
+   ADD BOT TO SERVER +
+  </a>
+
+  <a class="btn secondary"
+  href="https://discord.gg/WNXzHu74"
+  target="_blank" rel="noopener">
+   BOT SUPPORT
+  </a>
  </div>
 </section>
 
+<!-- COMMANDS -->
 <section id="commands">
+
  <h2 class="title">BOT <span class="gradient">COMMANDS</span></h2>
- <p class="desc">📌 جميع أوامر ZORIX BOT الجديدة، مقسمة إلى أقسام لتسهيل الوصول إليها.</p>
+
+ <p class="desc">
+  📌 جميع أوامر ZORIX BOT الجديدة، مقسمة إلى أقسام لتسهيل الوصول إليها.
+ </p>
+
  <div class="grid">
-  <article class="card"><h3>⚙️ إعدادات السيرفر <span class="crown">ADMIN</span></h3>
-   <div class="command">/settings</div><p>الإعدادات العامة.</p><div class="command">/سيرفر</div><p>تجهيز السيرفر برتب ورومات.</p><div class="command">/امان</div><p>السبام والشتيمة والتخريب والبوتات.</p><div class="command">/الوان</div><p>لون اللوجات أو الاقتراحات.</p><div class="command">/حالة_السيرفر</div><p>السيرفر نشط ولا نايم.</p><div class="command">/امر_التفاعل</div><p>مين متفاعل ومين لأ.</p><div class="command">/قول</div><p>البوت يبعت رسالة باسمه.</p>
+
+  <article class="card">
+   <h3>⚙️ إعدادات السيرفر <span class="crown">ADMIN</span></h3>
+   <div class="command">/settings</div>
+   <p>الإعدادات العامة.</p>
+   <div class="command">/سيرفر</div>
+   <p>تجهيز السيرفر برتب ورومات.</p>
+   <div class="command">/امان</div>
+   <p>السبام والشتيمة والتخريب والبوتات.</p>
+   <div class="command">/الوان</div>
+   <p>لون اللوجات أو الاقتراحات.</p>
+   <div class="command">/حالة_السيرفر</div>
+   <p>السيرفر نشط ولا نايم.</p>
+   <div class="command">/امر_التفاعل</div>
+   <p>مين متفاعل ومين لأ.</p>
+   <div class="command">/قول</div>
+   <p>البوت يبعت رسالة باسمه.</p>
   </article>
-  <article class="card"><h3>👋 الترحيب <span class="crown">ADMIN</span></h3><div class="command">/ترحيب</div><p>إعدادات الترحيب.</p><div class="command">/welcome_test</div><p>تجربة الترحيب.</p><div class="command">/welcome_off</div><p>إيقاف الترحيب.</p></article>
-  <article class="card"><h3>🧩 اللوحات <span class="crown">ADMIN</span></h3><div class="command">/تكت</div><p>التذاكر.</p><div class="command">/تقديم</div><p>التقديمات.</p><div class="command">/rating_panel</div><p>لوحة تقييم.</p><div class="command">/panel_edit</div><p>تعديل لوحة.</p><div class="command">/panel_delete</div><p>مسح لوحة.</p><div class="command">/تنظيم_الاداره</div><p>دخول وخروج الخدمة والشكاوي.</p><div class="command">/اقتراحات</div><p>لوحة اقتراحات.</p><div class="command">/اثبت_نفسك</div><p>لوحة تسجيل العضو.</p></article>
-  <article class="card"><h3>🔨 الإدارة والعقوبات</h3><div class="command">/clear</div><p>مسح رسايل.</p><div class="command">/kick</div><p>طرد.</p><div class="command">/ban</div><p>حظر.</p><div class="command">/timeout</div><p>ميوت مؤقت.</p><div class="command">/فصل_اداري</div><p>فصل إداري بالسبب. <span class="crown">ADMIN</span></p></article>
-  <article class="card"><h3>🛡️ الحماية <span class="crown">ADMIN</span></h3><div class="command">/حماية الروابط</div><p>تشغيل أو إيقاف منع الروابط.</p><div class="command">/حماية منع_كلمة</div><p>إضافة كلمة ممنوعة.</p><div class="command">/حماية شيل_كلمة</div><p>شيل كلمة.</p><div class="command">/حماية الكلمات</div><p>عرض الممنوعات.</p></article>
-  <article class="card"><h3>💬 الردود والاختصارات <span class="crown">ADMIN</span></h3><div class="command">/رد اضافة</div><p>إضافة رد تلقائي.</p><div class="command">/رد مسح</div><p>مسح رد.</p><div class="command">/رد القائمة</div><p>عرض الردود.</p><div class="command">/اختصار اضافة</div><p>إضافة اختصار.</p><div class="command">/اختصار مسح</div><p>مسح اختصار.</p><div class="command">/اختصار القائمة</div><p>عرض الاختصارات.</p></article>
-  <article class="card"><h3>📈 اللفلات</h3><div class="command">/rank</div><p>لفلك.</p><div class="command">/leaderboard</div><p>أعلى 10.</p><div class="command">/levelrole</div><p>رتبة عند لفل معين. <span class="crown">ADMIN</span></p><div class="command">/لفل تشغيل</div><p>تشغيل أو إيقاف اللفلات. <span class="crown">ADMIN</span></p><div class="command">/لفل روم</div><p>روم رسايل اللفل. <span class="crown">ADMIN</span></p><div class="command">/لفل اعطاء</div><p>زيادة لفلات. <span class="crown">ADMIN</span></p><div class="command">/لفل سحب</div><p>تقليل لفلات. <span class="crown">ADMIN</span></p><div class="command">/لفل تحديد</div><p>تحديد لفل عضو. <span class="crown">ADMIN</span></p></article>
-  <article class="card"><h3>🎭 الرتب والرومات</h3><div class="command">/ادارة_الرتب</div><p>إنشاء ومسح وإعطاء وسحب وتغيير لون الرتب.</p><div class="command">/انشاء روم_كتابي</div><p>روم كتابي.</p><div class="command">/انشاء روم_صوتي</div><p>روم صوتي.</p><div class="command">/انشاء كاتيجوري</div><p>كاتيجوري.</p><div class="command">/انشاء رتبة</div><p>رتبة.</p></article>
-  <article class="card"><h3>🎵 القرآن والأغاني</h3><div class="command">/quran</div><p>قرآن 24 ساعة. <span class="crown">ADMIN</span></p><div class="command">/quran_stop</div><p>إيقاف القرآن. <span class="crown">ADMIN</span></p><div class="command">/اغاني</div><p>تشغيل أو لوحة التحكم.</p></article>
-  <article class="card"><h3>🎙️ تسجيل المكالمات <span class="crown">ADMIN</span></h3><div class="command">/تسجيل تفعيل</div><p>تفعيل التسجيل.</p><div class="command">/تسجيل ايقاف</div><p>إيقاف التسجيل.</p></article>
-  <article class="card"><h3>🎮 أوامر عامة</h3><div class="command">/العاب</div><p>ميني جيمز.</p><div class="command">/rate</div><p>تقييم السيرفر.</p><div class="command">/suggest</div><p>تقديم اقتراح.</p><div class="command">/ping</div><p>سرعة البوت.</p></article>
-  <article class="card"><h3>👑 صاحب البوت <span class="crown">OWNER</span></h3><div class="command">/السيرفرات</div><p>عدد السيرفرات والأعضاء.</p></article>
+
+  <article class="card">
+   <h3>👋 الترحيب <span class="crown">ADMIN</span></h3>
+   <div class="command">/ترحيب</div>
+   <p>إعدادات الترحيب.</p>
+   <div class="command">/welcome_test</div>
+   <p>تجربة الترحيب.</p>
+   <div class="command">/welcome_off</div>
+   <p>إيقاف الترحيب.</p>
+  </article>
+
+  <article class="card">
+   <h3>🧩 اللوحات <span class="crown">ADMIN</span></h3>
+   <div class="command">/تكت</div>
+   <p>التذاكر.</p>
+   <div class="command">/تقديم</div>
+   <p>التقديمات.</p>
+   <div class="command">/rating_panel</div>
+   <p>لوحة تقييم.</p>
+   <div class="command">/panel_edit</div>
+   <p>تعديل لوحة.</p>
+   <div class="command">/panel_delete</div>
+   <p>مسح لوحة.</p>
+   <div class="command">/تنظيم_الاداره</div>
+   <p>دخول وخروج الخدمة والشكاوي.</p>
+   <div class="command">/اقتراحات</div>
+   <p>لوحة اقتراحات.</p>
+   <div class="command">/اثبت_نفسك</div>
+   <p>لوحة تسجيل العضو.</p>
+  </article>
+
+  <article class="card">
+   <h3>🔨 الإدارة والعقوبات</h3>
+   <div class="command">/clear</div>
+   <p>مسح رسايل.</p>
+   <div class="command">/kick</div>
+   <p>طرد.</p>
+   <div class="command">/ban</div>
+   <p>حظر.</p>
+   <div class="command">/timeout</div>
+   <p>ميوت مؤقت.</p>
+   <div class="command">/فصل_اداري</div>
+   <p>فصل إداري بالسبب. <span class="crown">ADMIN</span></p>
+  </article>
+
+  <article class="card">
+   <h3>🛡️ الحماية <span class="crown">ADMIN</span></h3>
+   <div class="command">/حماية الروابط</div>
+   <p>تشغيل أو إيقاف منع الروابط.</p>
+   <div class="command">/حماية منع_كلمة</div>
+   <p>إضافة كلمة ممنوعة.</p>
+   <div class="command">/حماية شيل_كلمة</div>
+   <p>شيل كلمة.</p>
+   <div class="command">/حماية الكلمات</div>
+   <p>عرض الممنوعات.</p>
+  </article>
+
+  <article class="card">
+   <h3>💬 الردود والاختصارات <span class="crown">ADMIN</span></h3>
+   <div class="command">/رد اضافة</div>
+   <p>إضافة رد تلقائي.</p>
+   <div class="command">/رد مسح</div>
+   <p>مسح رد.</p>
+   <div class="command">/رد القائمة</div>
+   <p>عرض الردود.</p>
+   <div class="command">/اختصار اضافة</div>
+   <p>إضافة اختصار.</p>
+   <div class="command">/اختصار مسح</div>
+   <p>مسح اختصار.</p>
+   <div class="command">/اختصار القائمة</div>
+   <p>عرض الاختصارات.</p>
+  </article>
+
+  <article class="card">
+   <h3>📈 اللفلات</h3>
+   <div class="command">/rank</div>
+   <p>لفلك.</p>
+   <div class="command">/leaderboard</div>
+   <p>أعلى 10.</p>
+   <div class="command">/levelrole</div>
+   <p>رتبة عند لفل معين. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل تشغيل</div>
+   <p>تشغيل أو إيقاف اللفلات. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل روم</div>
+   <p>روم رسايل اللفل. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل اعطاء</div>
+   <p>زيادة لفلات. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل سحب</div>
+   <p>تقليل لفلات. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل تحديد</div>
+   <p>تحديد لفل عضو. <span class="crown">ADMIN</span></p>
+  </article>
+
+  <article class="card">
+   <h3>🎭 الرتب والرومات</h3>
+   <div class="command">/ادارة_الرتب</div>
+   <p>إنشاء ومسح وإعطاء وسحب وتغيير لون الرتب.</p>
+   <div class="command">/انشاء روم_كتابي</div>
+   <p>روم كتابي.</p>
+   <div class="command">/انشاء روم_صوتي</div>
+   <p>روم صوتي.</p>
+   <div class="command">/انشاء كاتيجوري</div>
+   <p>كاتيجوري.</p>
+   <div class="command">/انشاء رتبة</div>
+   <p>رتبة.</p>
+  </article>
+
+  <article class="card">
+   <h3>🎵 القرآن والأغاني</h3>
+   <div class="command">/quran</div>
+   <p>قرآن 24 ساعة. <span class="crown">ADMIN</span></p>
+   <div class="command">/quran_stop</div>
+   <p>إيقاف القرآن. <span class="crown">ADMIN</span></p>
+   <div class="command">/اغاني</div>
+   <p>تشغيل أو لوحة التحكم.</p>
+  </article>
+
+  <article class="card">
+   <h3>🎙️ تسجيل المكالمات <span class="crown">ADMIN</span></h3>
+   <div class="command">/تسجيل تفعيل</div>
+   <p>تفعيل التسجيل.</p>
+   <div class="command">/تسجيل ايقاف</div>
+   <p>إيقاف التسجيل.</p>
+  </article>
+
+  <article class="card">
+   <h3>🎮 أوامر عامة</h3>
+   <div class="command">/العاب</div>
+   <p>ميني جيمز.</p>
+   <div class="command">/rate</div>
+   <p>تقييم السيرفر.</p>
+   <div class="command">/suggest</div>
+   <p>تقديم اقتراح.</p>
+   <div class="command">/ping</div>
+   <p>سرعة البوت.</p>
+  </article>
+
+  <article class="card">
+   <h3>👑 صاحب البوت <span class="crown">OWNER</span></h3>
+   <div class="command">/السيرفرات</div>
+   <p>عدد السيرفرات والأعضاء.</p>
+  </article>
+
  </div>
 </section>
 
+<!-- SYSTEMS -->
 <section id="systems">
+
  <h2 class="title">ZORIX <span class="gradient">SYSTEMS</span></h2>
- <p class="desc">أنظمة ZORIX BOT وأهم الوظائف المتاحة في السيرفر.</p>
+
+ <p class="desc">
+  أنظمة ZORIX BOT وأهم الوظائف المتاحة في السيرفر.
+ </p>
+
  <div class="grid">
-  <article class="card"><h3>⚙️ إعدادات السيرفر</h3><p>إعدادات عامة، وتجهيز السيرفر برتب ورومات، ومتابعة النشاط والتفاعل.</p></article>
-  <article class="card"><h3>👋 الترحيب</h3><p>إعداد رسالة الترحيب وتجربتها وإيقافها.</p></article>
-  <article class="card"><h3>🧩 اللوحات</h3><p>لوحات التذاكر والتقديمات والتقييم والاقتراحات وتنظيم الإدارة.</p></article>
-  <article class="card"><h3>🔨 الإدارة والعقوبات</h3><p>إدارة الرسائل والأعضاء والعقوبات الإدارية.</p></article>
-  <article class="card"><h3>🛡️ الحماية</h3><p>الحماية من الروابط والكلمات الممنوعة والسبام والشتيمة والتخريب والبوتات.</p></article>
-  <article class="card"><h3>💬 الردود والاختصارات</h3><p>إنشاء وإدارة الردود التلقائية واختصارات الأوامر.</p></article>
-  <article class="card"><h3>📈 اللفلات والرتب</h3><p>نظام مستويات الأعضاء وإدارة الرتب وألوانها.</p></article>
-  <article class="card"><h3>🛠️ إنشاء الرومات</h3><p>إنشاء الرومات الكتابية والصوتية والأقسام والرتب.</p></article>
-  <article class="card"><h3>📖 القرآن والأغاني</h3><p>تشغيل القرآن وإدارة تشغيل الأغاني ولوحة التحكم.</p></article>
-  <article class="card"><h3>🎙️ تسجيل المكالمات</h3><p>تفعيل التسجيل وتحديد رومات التسجيل أو إيقافه.</p></article>
-  <article class="card"><h3>🎮 أدوات الأعضاء</h3><p>الألعاب والتقييم والاقتراحات ومعرفة سرعة البوت.</p></article>
-  <article class="card"><h3>👑 أدوات صاحب البوت</h3><p>عرض عدد السيرفرات والأعضاء.</p></article>
+
+  <article class="card">
+   <h3>⚙️ إعدادات السيرفر</h3>
+   <p>إعدادات عامة، وتجهيز السيرفر برتب ورومات، ومتابعة النشاط والتفاعل.</p>
+  </article>
+
+  <article class="card">
+   <h3>👋 الترحيب</h3>
+   <p>إعداد رسالة الترحيب وتجربتها وإيقافها.</p>
+  </article>
+
+  <article class="card">
+   <h3>🧩 اللوحات</h3>
+   <p>لوحات التذاكر والتقديمات والتقييم والاقتراحات وتنظيم الإدارة.</p>
+  </article>
+
+  <article class="card">
+   <h3>🔨 الإدارة والعقوبات</h3>
+   <p>إدارة الرسائل والأعضاء والعقوبات الإدارية.</p>
+  </article>
+
+  <article class="card">
+   <h3>🛡️ الحماية</h3>
+   <p>الحماية من الروابط والكلمات الممنوعة والسبام والشتيمة والتخريب والبوتات.</p>
+  </article>
+
+  <article class="card">
+   <h3>💬 الردود والاختصارات</h3>
+   <p>إنشاء وإدارة الردود التلقائية واختصارات الأوامر.</p>
+  </article>
+
+  <article class="card">
+   <h3>📈 اللفلات والرتب</h3>
+   <p>نظام مستويات الأعضاء وإدارة الرتب وألوانها.</p>
+  </article>
+
+  <article class="card">
+   <h3>🛠️ إنشاء الرومات</h3>
+   <p>إنشاء الرومات الكتابية والصوتية والأقسام والرتب.</p>
+  </article>
+
+  <article class="card">
+   <h3>📖 القرآن والأغاني</h3>
+   <p>تشغيل القرآن وإدارة تشغيل الأغاني ولوحة التحكم.</p>
+  </article>
+
+  <article class="card">
+   <h3>🎙️ تسجيل المكالمات</h3>
+   <p>تفعيل التسجيل وتحديد رومات التسجيل أو إيقافه.</p>
+  </article>
+
+  <article class="card">
+   <h3>🎮 أدوات الأعضاء</h3>
+   <p>الألعاب والتقييم والاقتراحات ومعرفة سرعة البوت.</p>
+  </article>
+
+  <article class="card">
+   <h3>👑 أدوات صاحب البوت</h3>
+   <p>عرض عدد السيرفرات والأعضاء.</p>
+  </article>
+
  </div>
 </section>
 
+<!-- DEVELOPER -->
 <section id="developer">
- <h2 class="title" style="text-align:center">ABOUT <span class="gradient">DEVELOPER</span></h2>
+
+ <h2 class="title" style="text-align:center">
+  ABOUT <span class="gradient">DEVELOPER</span>
+ </h2>
+
  <div class="card profile">
+
   <div class="avatar">S</div>
+
   <h2>STEVEN</h2>
-  <p style="color:#c18aff;margin:8px">BOT DEVELOPER & PROGRAMMER</p>
-  <p class="desc">أهلاً بيكم، أنا Steven مطور ومبرمج بوتات ديسكورد، وبقدم خدمات تطوير وبرمجة البوتات وتصميم الأنظمة. متاح لتطوير بوتات حسب طلبك.</p>
+
+  <p style="color:#c18aff;margin:8px">
+   BOT DEVELOPER & PROGRAMMER
+  </p>
+
+  <p class="desc">
+   أهلاً بيكم، أنا Steven مطور ومبرمج بوتات ديسكورد،
+   وبقدم خدمات تطوير وبرمجة البوتات وتصميم الأنظمة.
+   متاح لتطوير بوتات حسب طلبك.
+  </p>
+
   <div class="buttons">
-   <a class="btn social-btn discord-btn" href="https://discord.gg/5ArBr2ns" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" role="img" aria-label="Discord"><path d="M19.7 5.3A18.3 18.3 0 0 0 15.2 4l-.6 1.2a16.8 16.8 0 0 0-5.2 0L8.8 4a18.3 18.3 0 0 0-4.5 1.3C1.5 9.5.7 13.6 1.1 17.7a18.5 18.5 0 0 0 5.5 2.8l1.2-2a12 12 0 0 1-1.9-.9l.5-.4a13.2 13.2 0 0 0 11.2 0l.5.4a12 12 0 0 1-1.9.9l1.2 2a18.5 18.5 0 0 0 5.5-2.8c.5-4.8-.8-8.8-3.2-12.4ZM8.7 14.8c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm6.6 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"/></svg>
+
+   <a class="btn social-btn discord-btn"
+   href="https://discord.gg/5ArBr2ns"
+   target="_blank" rel="noopener">
+
+    <svg viewBox="0 0 24 24" role="img" aria-label="Discord">
+     <path d="M19.7 5.3A18.3 18.3 0 0 0 15.2 4l-.6 1.2a16.8 16.8 0 0 0-5.2 0L8.8 4a18.3 18.3 0 0 0-4.5 1.3C1.5 9.5.7 13.6 1.1 17.7a18.5 18.5 0 0 0 5.5 2.8l1.2-2a12 12 0 0 1-1.9-.9l.5-.4a13.2 13.2 0 0 0 11.2 0l.5.4a12 12 0 0 1-1.9.9l1.2 2a18.5 18.5 0 0 0 5.5-2.8c.5-4.8-.8-8.8-3.2-12.4ZM8.7 14.8c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm6.6 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"/>
+    </svg>
+
     MY DISCORD
    </a>
-   <a class="btn social-btn whatsapp-btn" href="https://wa.me/201288065849" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp"><path d="M12.04 2a9.9 9.9 0 0 0-8.48 15.02L2.2 22l5.1-1.34A9.96 9.96 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.02.8.81-2.94-.2-.31A8.14 8.14 0 1 1 12.04 20.1Zm4.47-6.1c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.46-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.5.58.18 1.1.15 1.51.09.46-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z"/></svg>
+
+   <a class="btn social-btn whatsapp-btn"
+   href="https://wa.me/201288065849"
+   target="_blank" rel="noopener">
+
+    <svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp">
+     <path d="M12.04 2a9.9 9.9 0 0 0-8.48 15.02L2.2 22l5.1-1.34A9.96 9.96 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.02.8.81-2.94-.2-.31A8.14 8.14 0 1 1 12.04 20.1Zm4.47-6.1c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.46-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.5.58.18 1.1.15 1.51.09.46-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z"/>
+    </svg>
+
     WHATSAPP
    </a>
+
   </div>
-  <div style="margin-top:25px;color:#aaa">PHONE: 01288065849</div>
+
+  <div style="margin-top:25px;color:#aaa">
+   PHONE: 01288065849
+  </div>
+
  </div>
 </section>
 
-<footer>© 2026 ZORIX BOT — ALL RIGHTS RESERVED<br>DEVELOPED BY STEVEN 💜</footer>
+<footer>
+ © 2026 ZORIX BOT — ALL RIGHTS RESERVED
+ <br>
+ DEVELOPED BY STEVEN 💜
+</footer>
 
 <script>
 const navButtons=document.querySelectorAll('nav button');
+
 function showPage(page){
- document.querySelectorAll('section').forEach(section=>section.classList.toggle('active',section.id===page));
- navButtons.forEach(button=>button.classList.toggle('active',button.dataset.page===page));
+ document.querySelectorAll('section').forEach(section=>{
+  section.classList.toggle('active',section.id===page);
+ });
+
+ navButtons.forEach(button=>{
+  button.classList.toggle('active',button.dataset.page===page);
+ });
+
  window.scrollTo({top:0,behavior:'smooth'});
 }
-navButtons.forEach(button=>button.addEventListener('click',()=>showPage(button.dataset.page)));
+
+navButtons.forEach(button=>{
+ button.addEventListener('click',()=>{
+  showPage(button.dataset.page);
+ });
+});
 </script>
+
 </body>
-</html>'''
-
-path = "/mnt/data/ZORIX-BOT-index-icons.html"
-with open(path, "w", encoding="utf-8") as f:
-    f.write(html)
-
-print("تم تجهيز الموقع كامل مع لوجو واتساب وديسكورد بجانب الأزرار.")
+</html>
