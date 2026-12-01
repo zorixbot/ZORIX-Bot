@@ -4,11 +4,13 @@ html = r'''<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090611">
+<meta name="description" content="الموقع الرسمي لبوت ZORIX BOT لديسكورد. اكتشف الأوامر والأنظمة وأضف البوت إلى سيرفرك.">
 <title>ZORIX BOT | Official Website</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#090611;--panel:#160e25;--purple:#922cff;--light:#c18aff;--white:#fff;--muted:#aaa0b9}
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--white)}
 header{position:sticky;top:0;z-index:10;background:#100a1dcc;backdrop-filter:blur(15px);border-bottom:1px solid #382052;padding:15px 7%;display:flex;align-items:center;justify-content:space-between;gap:15px}
 .logo{font-size:27px;font-weight:900;color:var(--light)}
@@ -65,117 +67,88 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
 
 <section id="commands">
  <h2 class="title">BOT <span class="gradient">COMMANDS</span></h2>
- <p class="desc">الأوامر الجديدة لبوت ZORIX BOT، مقسمة إلى أقسام لتسهيل الوصول إليها.</p>
+ <p class="desc">📌 جميع أوامر ZORIX BOT الجديدة، مقسمة إلى أقسام لتسهيل الوصول إليها.</p>
  <div class="grid">
-
-  <article class="card"><h3>👑 إعدادات السيرفر <span class="crown">ADMIN</span></h3>
-   <div class="command">/settings</div><p>الإعدادات العامة للسيرفر.</p>
-   <div class="command">/سيرفر</div><p>تجهيز السيرفر برتب ورومات حسب نوعه.</p>
-   <div class="command">/امان</div><p>منع السبام والشتيمة.</p>
-   <div class="command">/الوان</div><p>تحديد لون اللوجات أو الاقتراحات.</p>
-   <div class="command">/حالة_السيرفر</div><p>معرفة إذا كان السيرفر نشطًا اليوم أو هادئًا.</p>
-   <div class="command">/امر_التفاعل</div><p>معرفة الأعضاء المتفاعلين وغير المتفاعلين.</p>
-   <div class="command">/قول</div><p>إرسال رسالة باسم البوت.</p>
+  <article class="card"><h3>⚙️ إعدادات السيرفر <span class="crown">ADMIN</span></h3>
+   <div class="command">/settings</div><p>الإعدادات العامة.</p>
+   <div class="command">/سيرفر</div><p>تجهيز السيرفر برتب ورومات.</p>
+   <div class="command">/امان</div><p>السبام والشتيمة والتخريب والبوتات.</p>
+   <div class="command">/الوان</div><p>لون اللوجات أو الاقتراحات.</p>
+   <div class="command">/حالة_السيرفر</div><p>السيرفر نشط ولا نايم.</p>
+   <div class="command">/امر_التفاعل</div><p>مين متفاعل ومين لأ.</p>
+   <div class="command">/قول</div><p>البوت يبعت رسالة باسمه.</p>
   </article>
-
-  <article class="card"><h3>👑 الترحيب <span class="crown">ADMIN</span></h3>
+  <article class="card"><h3>👋 الترحيب <span class="crown">ADMIN</span></h3>
    <div class="command">/ترحيب</div><p>إعدادات الترحيب.</p>
-   <div class="command">/welcome_test</div><p>تجربة رسالة الترحيب عليك.</p>
+   <div class="command">/welcome_test</div><p>تجربة الترحيب.</p>
    <div class="command">/welcome_off</div><p>إيقاف الترحيب.</p>
   </article>
-
-  <article class="card"><h3>👑 اللوحات <span class="crown">ADMIN</span></h3>
-   <div class="command">/تكت</div><p>إعدادات التذاكر.</p>
-   <div class="command">/تقديم</div><p>إعدادات التقديمات.</p>
-   <div class="command">/rating_panel</div><p>إرسال لوحة تقييم.</p>
+  <article class="card"><h3>🧩 اللوحات <span class="crown">ADMIN</span></h3>
+   <div class="command">/تكت</div><p>التذاكر.</p>
+   <div class="command">/تقديم</div><p>التقديمات.</p>
+   <div class="command">/rating_panel</div><p>لوحة تقييم.</p>
    <div class="command">/panel_edit</div><p>تعديل لوحة.</p>
    <div class="command">/panel_delete</div><p>مسح لوحة.</p>
-   <div class="command">/تنظيم_الاداره</div><p>حضور وانصراف الإداريين وزرار الشكاوي.</p>
-   <div class="command">/اقتراحات</div><p>إرسال لوحة اقتراحات.</p>
-   <div class="command">/اثبت_نفسك</div><p>لوحة تسجيل العضو لنفسه.</p>
+   <div class="command">/تنظيم_الاداره</div><p>دخول وخروج الخدمة والشكاوي.</p>
+   <div class="command">/اقتراحات</div><p>لوحة اقتراحات.</p>
+   <div class="command">/اثبت_نفسك</div><p>لوحة تسجيل العضو.</p>
   </article>
-
-  <article class="card"><h3>⚖️ الإدارة والعقوبات</h3>
-   <div class="command">/clear</div><p>مسح رسائل — Manage Messages.</p>
-   <div class="command">/kick</div><p>طرد عضو — Kick Members.</p>
-   <div class="command">/ban</div><p>حظر عضو — Ban Members.</p>
-   <div class="command">/timeout</div><p>ميوت مؤقت — Moderate Members.</p>
-   <div class="command">/فصل_اداري</div><p>فصل إداري مع إرسال السبب. <span class="crown">ADMIN</span></p>
+  <article class="card"><h3>🔨 الإدارة والعقوبات</h3>
+   <div class="command">/clear</div><p>مسح رسايل.</p>
+   <div class="command">/kick</div><p>طرد.</p>
+   <div class="command">/ban</div><p>حظر.</p>
+   <div class="command">/timeout</div><p>ميوت مؤقت.</p>
+   <div class="command">/فصل_اداري</div><p>فصل إداري بالسبب. <span class="crown">ADMIN</span></p>
   </article>
-
-  <article class="card"><h3>👑 الحماية <span class="crown">ADMIN</span></h3>
+  <article class="card"><h3>🛡️ الحماية <span class="crown">ADMIN</span></h3>
    <div class="command">/حماية الروابط</div><p>تشغيل أو إيقاف منع الروابط.</p>
    <div class="command">/حماية منع_كلمة</div><p>إضافة كلمة ممنوعة.</p>
-   <div class="command">/حماية شيل_كلمة</div><p>إزالة كلمة من الممنوعات.</p>
-   <div class="command">/حماية الكلمات</div><p>عرض الكلمات الممنوعة.</p>
+   <div class="command">/حماية شيل_كلمة</div><p>شيل كلمة.</p>
+   <div class="command">/حماية الكلمات</div><p>عرض الممنوعات.</p>
   </article>
-
-  <article class="card"><h3>👑 الرد التلقائي والاختصارات <span class="crown">ADMIN</span></h3>
+  <article class="card"><h3>💬 الردود والاختصارات <span class="crown">ADMIN</span></h3>
    <div class="command">/رد اضافة</div><p>إضافة رد تلقائي.</p>
-   <div class="command">/رد مسح</div><p>مسح رد تلقائي.</p>
-   <div class="command">/رد القائمة</div><p>عرض الردود التلقائية.</p>
-   <div class="command">/اختصار اضافة</div><p>إضافة اختصار أمر.</p>
+   <div class="command">/رد مسح</div><p>مسح رد.</p>
+   <div class="command">/رد القائمة</div><p>عرض الردود.</p>
+   <div class="command">/اختصار اضافة</div><p>إضافة اختصار.</p>
    <div class="command">/اختصار مسح</div><p>مسح اختصار.</p>
    <div class="command">/اختصار القائمة</div><p>عرض الاختصارات.</p>
   </article>
-
-  <article class="card"><h3>🏆 اللفلات</h3>
-   <p><b>متاح للجميع:</b></p>
-   <div class="command">/rank</div><p>عرض لفلك.</p>
-   <div class="command">/leaderboard</div><p>عرض أعلى 10 أعضاء.</p>
-   <p><b>للأدمن:</b> <span class="crown">ADMIN</span></p>
-   <div class="command">/levelrole</div><p>تحديد رتبة عند لفل معين.</p>
-   <div class="command">/لفل تشغيل</div><p>تشغيل أو إيقاف نظام اللفلات.</p>
-   <div class="command">/لفل روم</div><p>تحديد روم رسائل اللفل.</p>
-   <div class="command">/لفل اعطاء</div><p>زيادة لفلات عضو.</p>
-   <div class="command">/لفل سحب</div><p>تقليل لفلات عضو.</p>
-   <div class="command">/لفل تحديد</div><p>تحديد لفل عضو، و0 للتصفير.</p>
+  <article class="card"><h3>📈 اللفلات</h3>
+   <div class="command">/rank</div><p>لفلك.</p>
+   <div class="command">/leaderboard</div><p>أعلى 10.</p>
+   <div class="command">/levelrole</div><p>رتبة عند لفل معين. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل تشغيل</div><p>تشغيل أو إيقاف اللفلات. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل روم</div><p>روم رسايل اللفل. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل اعطاء</div><p>زيادة لفلات. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل سحب</div><p>تقليل لفلات. <span class="crown">ADMIN</span></p>
+   <div class="command">/لفل تحديد</div><p>تحديد لفل عضو. <span class="crown">ADMIN</span></p>
   </article>
-
-  <article class="card"><h3>🎭 الرتب — Manage Roles</h3>
-   <div class="command">/رتبة اعطاء</div><p>إعطاء رتبة لعضو.</p>
-   <div class="command">/رتبة سحب</div><p>سحب رتبة من عضو.</p>
-   <div class="command">/رتبة انشاء</div><p>إنشاء رتبة.</p>
-   <div class="command">/رتبة مسح</div><p>مسح رتبة.</p>
-   <div class="command">/رتبة لون</div><p>تغيير لون رتبة.</p>
-   <div class="command">/ادارة_الرتب</div><p>إدارة جميع الرتب من أمر واحد.</p>
+  <article class="card"><h3>🎭 الرتب والرومات</h3>
+   <div class="command">/ادارة_الرتب</div><p>إنشاء ومسح وإعطاء وسحب وتغيير لون الرتب.</p>
+   <div class="command">/انشاء روم_كتابي</div><p>روم كتابي.</p>
+   <div class="command">/انشاء روم_صوتي</div><p>روم صوتي.</p>
+   <div class="command">/انشاء كاتيجوري</div><p>كاتيجوري.</p>
+   <div class="command">/انشاء رتبة</div><p>رتبة.</p>
   </article>
-
-  <article class="card"><h3>🛠️ الإنشاء — Manage Channels</h3>
-   <div class="command">/انشاء روم_كتابي</div><p>إنشاء روم كتابي.</p>
-   <div class="command">/انشاء روم_صوتي</div><p>إنشاء روم صوتي.</p>
-   <div class="command">/انشاء كاتيجوري</div><p>إنشاء قسم للرومات.</p>
-   <div class="command">/انشاء رتبة</div><p>إنشاء رتبة جديدة.</p>
+  <article class="card"><h3>🎵 القرآن والأغاني</h3>
+   <div class="command">/quran</div><p>قرآن 24 ساعة. <span class="crown">ADMIN</span></p>
+   <div class="command">/quran_stop</div><p>إيقاف القرآن. <span class="crown">ADMIN</span></p>
+   <div class="command">/اغاني</div><p>تشغيل أو لوحة التحكم.</p>
   </article>
-
-  <article class="card"><h3>👑 القرآن <span class="crown">ADMIN</span></h3>
-   <div class="command">/quran</div><p>تشغيل القرآن 24 ساعة مع اختيار القارئ والروم.</p>
-   <div class="command">/quran_stop</div><p>إيقاف القرآن وخروج البوت.</p>
-  </article>
-
-  <article class="card"><h3>🎵 الأغاني</h3>
-   <div class="command">/اغنية تشغيل</div><p>تشغيل أغنية بالاسم أو الرابط.</p>
-   <div class="command">/اغنية اضافة</div><p>إضافة أغنية للمكتبة.</p>
-   <div class="command">/اغنية حذف</div><p>مسح أغنية من المكتبة.</p>
-   <div class="command">/اغنية القائمة</div><p>عرض الأغاني المستنية.</p>
-   <div class="command">/اغنية تخطي</div><p>تخطي الأغنية الحالية.</p>
-   <div class="command">/اغنية ايقاف</div><p>إيقاف الأغاني.</p>
-   <div class="command">/اغنية صوت</div><p>تحديد مستوى الصوت من 0 إلى 200.</p>
-   <div class="command">/اغنية جودة</div><p>تحديد جودة الصوت.</p>
-  </article>
-
-  <article class="card"><h3>👑 تسجيل المكالمات <span class="crown">ADMIN</span></h3>
-   <div class="command">/تسجيل تفعيل</div><p>اختيار روم التسجيل وروم إرسال التسجيل.</p>
+  <article class="card"><h3>🎙️ تسجيل المكالمات <span class="crown">ADMIN</span></h3>
+   <div class="command">/تسجيل تفعيل</div><p>تفعيل التسجيل.</p>
    <div class="command">/تسجيل ايقاف</div><p>إيقاف التسجيل.</p>
   </article>
-
-  <article class="card"><h3>🌟 أوامر عامة للأعضاء</h3>
-   <div class="command">/العاب</div><p>ميني جيمز وألعاب بسيطة.</p>
+  <article class="card"><h3>🎮 أوامر عامة</h3>
+   <div class="command">/العاب</div><p>ميني جيمز.</p>
    <div class="command">/rate</div><p>تقييم السيرفر.</p>
    <div class="command">/suggest</div><p>تقديم اقتراح.</p>
-   <div class="command">/ping</div><p>معرفة سرعة البوت.</p>
+   <div class="command">/ping</div><p>سرعة البوت.</p>
   </article>
-
+  <article class="card"><h3>👑 صاحب البوت <span class="crown">OWNER</span></h3>
+   <div class="command">/السيرفرات</div><p>عدد السيرفرات والأعضاء.</p>
+  </article>
  </div>
 </section>
 
@@ -183,17 +156,18 @@ footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--m
  <h2 class="title">ZORIX <span class="gradient">SYSTEMS</span></h2>
  <p class="desc">أنظمة ZORIX BOT وأهم الوظائف المتاحة في السيرفر.</p>
  <div class="grid">
-  <article class="card"><h3>👑 إعدادات السيرفر</h3><p>إعدادات عامة، وتجهيز السيرفر برتب ورومات، ومتابعة النشاط والتفاعل.</p></article>
+  <article class="card"><h3>⚙️ إعدادات السيرفر</h3><p>إعدادات عامة، وتجهيز السيرفر برتب ورومات، ومتابعة النشاط والتفاعل.</p></article>
   <article class="card"><h3>👋 الترحيب</h3><p>إعداد رسالة الترحيب وتجربتها وإيقافها.</p></article>
-  <article class="card"><h3>📝 اللوحات</h3><p>لوحات التذاكر والتقديمات والتقييم والاقتراحات وتنظيم الإدارة.</p></article>
-  <article class="card"><h3>⚖️ الإدارة والعقوبات</h3><p>إدارة الرسائل والأعضاء والعقوبات الإدارية.</p></article>
-  <article class="card"><h3>🛡️ الحماية</h3><p>الحماية من الروابط والكلمات الممنوعة والسبام والشتيمة.</p></article>
+  <article class="card"><h3>🧩 اللوحات</h3><p>لوحات التذاكر والتقديمات والتقييم والاقتراحات وتنظيم الإدارة.</p></article>
+  <article class="card"><h3>🔨 الإدارة والعقوبات</h3><p>إدارة الرسائل والأعضاء والعقوبات الإدارية.</p></article>
+  <article class="card"><h3>🛡️ الحماية</h3><p>الحماية من الروابط والكلمات الممنوعة والسبام والشتيمة والتخريب والبوتات.</p></article>
   <article class="card"><h3>💬 الردود والاختصارات</h3><p>إنشاء وإدارة الردود التلقائية واختصارات الأوامر.</p></article>
-  <article class="card"><h3>🏆 اللفلات والرتب</h3><p>نظام مستويات الأعضاء وإدارة الرتب وألوانها.</p></article>
-  <article class="card"><h3>🛠️ الإنشاء</h3><p>إنشاء الرومات الكتابية والصوتية والأقسام والرتب.</p></article>
-  <article class="card"><h3>📖 القرآن والأغاني</h3><p>تشغيل القرآن وإدارة تشغيل الأغاني والمكتبة والصوت.</p></article>
-  <article class="card"><h3>🎙️ تسجيل المكالمات</h3><p>تفعيل التسجيل وتحديد رومات التسجيل والإرسال أو إيقافه.</p></article>
-  <article class="card"><h3>🌟 أدوات الأعضاء</h3><p>الألعاب والتقييم والاقتراحات ومعرفة سرعة البوت.</p></article>
+  <article class="card"><h3>📈 اللفلات والرتب</h3><p>نظام مستويات الأعضاء وإدارة الرتب وألوانها.</p></article>
+  <article class="card"><h3>🛠️ إنشاء الرومات</h3><p>إنشاء الرومات الكتابية والصوتية والأقسام والرتب.</p></article>
+  <article class="card"><h3>📖 القرآن والأغاني</h3><p>تشغيل القرآن وإدارة تشغيل الأغاني ولوحة التحكم.</p></article>
+  <article class="card"><h3>🎙️ تسجيل المكالمات</h3><p>تفعيل التسجيل وتحديد رومات التسجيل أو إيقافه.</p></article>
+  <article class="card"><h3>🎮 أدوات الأعضاء</h3><p>الألعاب والتقييم والاقتراحات ومعرفة سرعة البوت.</p></article>
+  <article class="card"><h3>👑 أدوات صاحب البوت</h3><p>عرض عدد السيرفرات والأعضاء.</p></article>
  </div>
 </section>
 
@@ -225,7 +199,8 @@ navButtons.forEach(button=>button.addEventListener('click',()=>showPage(button.d
 </script>
 </body>
 </html>'''
-path = "/mnt/data/ZORIX-BOT-commands-updated.html"
+
+path = "/mnt/data/ZORIX-BOT-full-website.html"
 with open(path, "w", encoding="utf-8") as f:
     f.write(html)
-print("تم تجهيز ملف الموقع بعد استبدال قائمة الأوامر القديمة بالكامل بالقائمة الجديدة.")
+print(f"تم إنشاء الموقع كاملًا: {path}")
